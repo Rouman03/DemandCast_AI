@@ -1,42 +1,150 @@
-# DemandCast AI – Intelligent Supply Chain Demand Forecasting System
+# DemandCast AI
 
-## Project Overview
-
-DemandCast AI is an end-to-end AI-powered supply chain demand forecasting platform designed to improve inventory planning, retail demand prediction, and supply chain decision-making.
-
-The system uses advanced Machine Learning and Deep Learning models including XGBoost, LSTM, and Temporal Fusion Transformer (TFT) to generate accurate multi-horizon demand forecasts.
-
-The platform also includes explainable AI using SHAP, monitoring systems, drift detection, automated retraining pipelines, FastAPI backend services, interactive Streamlit dashboards, and Docker-based deployment support.
-
-This project simulates a real-world enterprise forecasting system used in retail and logistics industries.
+Enterprise Supply Chain Demand Forecasting Platform using Machine Learning, Deep Learning, Explainable AI, Monitoring Pipelines, and Production-Ready APIs.
 
 ---
 
-# Problem Statement
+# Project Overview
 
-Traditional demand forecasting systems based on moving averages and statistical methods fail to effectively capture:
+DemandCast AI is an end-to-end intelligent demand forecasting system developed for retail and supply chain optimization.
 
-- Seasonal trends
-- Demand fluctuations
-- Promotional effects
-- Sales volatility
-- Long-term temporal dependencies
-- Dynamic supply chain behavior
+The platform predicts future product demand using advanced forecasting models including:
 
-DemandCast AI solves these limitations using advanced AI forecasting techniques capable of learning complex demand patterns from historical sales data.
+- XGBoost
+- LSTM Networks
+- Temporal Fusion Transformer (TFT)
+
+The project also includes:
+
+- Explainable AI using SHAP
+- Forecast monitoring systems
+- Drift detection pipelines
+- Automated retraining
+- FastAPI backend services
+- Interactive Streamlit dashboards
+- Docker deployment support
+
+This project simulates a real-world enterprise forecasting system used in logistics, retail, and supply chain industries.
 
 ---
 
-# Objectives
+# Key Features
 
-- Build an AI-powered multi-horizon demand forecasting system
-- Improve forecasting accuracy using Machine Learning and Deep Learning
-- Implement explainable forecasting using SHAP
-- Detect forecasting drift and monitor model performance
-- Automate retraining when model performance degrades
-- Develop production-ready APIs using FastAPI
-- Create an interactive forecasting dashboard using Streamlit
-- Containerize the system using Docker
+## Forecasting Models
+
+- XGBoost Forecasting
+- LSTM Time-Series Prediction
+- Temporal Fusion Transformer (TFT)
+
+## Feature Engineering
+
+- Lag Features
+- Rolling Statistics
+- Time-Based Features
+- Seasonal Trend Learning
+
+## Explainable AI
+
+- SHAP Feature Importance
+- Forecast Interpretability
+- Prediction Transparency
+
+## Monitoring System
+
+- WMAPE Tracking
+- RMSE Monitoring
+- Forecast Drift Detection
+- Error Analysis
+
+## Automated Retraining
+
+- Performance Degradation Detection
+- Automatic Model Retraining
+- Model Persistence
+
+## Backend APIs
+
+- FastAPI Production APIs
+- Swagger Documentation
+- Real-Time Forecast Endpoints
+
+## Interactive Dashboard
+
+- Enterprise UI
+- Forecast Visualization
+- Inventory Risk Analytics
+- Demand Distribution Analysis
+- KPI Monitoring
+
+## Deployment
+
+- Docker Containerization
+- Cloud Deployment Ready
+
+---
+
+# Dashboard Preview
+
+## Main Forecast Dashboard
+
+![Dashboard](assets/dashboard_main.png)
+
+---
+
+## Analytics and Risk Monitoring
+
+![Analytics](assets/dashboard_analytics.png)
+
+---
+
+# Project Architecture
+
+```text
+DemandCast_AI/
+│
+├── backend/
+│   ├── app.py
+│   ├── routes/
+│   ├── services/
+│   └── utils/
+│
+├── data/
+│   └── raw/
+│
+├── explainability/
+│   └── shap_analysis.py
+│
+├── frontend/
+│   └── dashboard.py
+│
+├── models/
+│   ├── xgboost_model.py
+│   ├── lstm_model.py
+│   └── tft_model.py
+│
+├── monitoring/
+│   ├── metrics.py
+│   └── drift_detection.py
+│
+├── notebooks/
+│   ├── eda.py
+│   └── feature_engineering.py
+│
+├── processed/
+│
+├── retraining/
+│   └── retrain_pipeline.py
+│
+├── saved_models/
+│
+├── docker/
+│   └── Dockerfile
+│
+├── requirements.txt
+├── README.md
+├── .dockerignore
+└── .gitignore
+```
 
 ---
 
@@ -52,59 +160,12 @@ Dataset Files:
 - sell_prices.csv
 
 Dataset Source:
+
 https://www.kaggle.com/competitions/m5-forecasting-accuracy
 
 ---
 
-# Project Architecture
-
-DemandCast_AI/
-│
-├── backend/
-│ ├── app.py
-│ ├── routes/
-│ ├── services/
-│ └── utils/
-│
-├── data/
-│ └── raw/
-│
-├── explainability/
-│ └── shap_analysis.py
-│
-├── frontend/
-│ └── dashboard.py
-│
-├── models/
-│ ├── xgboost_model.py
-│ ├── lstm_model.py
-│ └── tft_model.py
-│
-├── monitoring/
-│ ├── metrics.py
-│ └── drift_detection.py
-│
-├── notebooks/
-│ ├── eda.py
-│ └── feature_engineering.py
-│
-├── processed/
-│
-├── retraining/
-│ └── retrain_pipeline.py
-│
-├── saved_models/
-│
-├── docker/
-│ └── Dockerfile
-│
-├── requirements.txt
-├── README.md
-└── .dockerignore
-
----
-
-# Core Technologies Used
+# Technologies Used
 
 ## Programming Language
 
@@ -119,7 +180,7 @@ DemandCast_AI/
 
 - PyTorch
 - LSTM
-- Temporal Fusion Transformer (TFT)
+- Temporal Fusion Transformer
 
 ## Explainable AI
 
@@ -135,10 +196,10 @@ DemandCast_AI/
 - Streamlit
 - Plotly
 
-## Monitoring & Retraining
+## Monitoring
 
 - Drift Detection
-- Automated Retraining Pipeline
+- Retraining Pipelines
 
 ## Deployment
 
@@ -146,76 +207,23 @@ DemandCast_AI/
 
 ---
 
-# Key Features
-
-## Advanced Forecasting Models
-
-- XGBoost forecasting
-- LSTM demand prediction
-- Temporal Fusion Transformer forecasting
-
-## Feature Engineering
-
-- Lag features
-- Rolling statistics
-- Date-based features
-- Demand trend analysis
-
-## Explainable AI
-
-- SHAP feature importance
-- Forecast interpretation
-- Model transparency
-
-## Production Backend
-
-- FastAPI forecasting APIs
-- Interactive Swagger documentation
-- Real-time prediction support
-
-## Interactive Dashboard
-
-- Enterprise-style Streamlit dashboard
-- Forecast visualization
-- KPI analytics
-- Demand trend analysis
-
-## Monitoring System
-
-- Forecast accuracy tracking
-- Drift detection
-- Error analysis
-
-## Automated Retraining
-
-- Performance degradation detection
-- Automatic model retraining
-- Model persistence using Joblib
-
-## Deployment Support
-
-- Docker containerization
-- Cloud deployment ready
-
----
-
 # Exploratory Data Analysis
 
-The project performs extensive exploratory data analysis including:
+The project performs:
 
-- Sales trend visualization
-- Missing value analysis
-- Demand distribution analysis
-- Time-series inspection
-- Seasonal demand analysis
+- Sales Trend Analysis
+- Missing Value Inspection
+- Seasonal Pattern Analysis
+- Demand Distribution Analysis
+- Forecast Visualization
 
 ---
 
 # Feature Engineering
 
-The following forecasting features were generated:
+Generated forecasting features include:
 
-## Date Features
+## Time Features
 
 - Day
 - Month
@@ -233,24 +241,24 @@ The following forecasting features were generated:
 - rolling_mean_7
 - rolling_std_7
 
-These features help forecasting models learn temporal demand behavior effectively.
+These features improve forecasting performance and temporal learning.
 
 ---
 
 # Machine Learning Model
 
-## XGBoost Forecasting Model
+## XGBoost Forecasting
 
-XGBoost was used as the baseline Machine Learning forecasting model.
+XGBoost is used as the primary baseline forecasting model.
 
-### Features:
+### Features
 
-- Fast training
-- Strong forecasting baseline
-- Feature importance analysis
-- High forecasting performance
+- Fast Training
+- Strong Accuracy
+- Feature Importance
+- Robust Forecasting
 
-### Evaluation Metrics:
+### Metrics
 
 - MAE
 - RMSE
@@ -260,51 +268,51 @@ XGBoost was used as the baseline Machine Learning forecasting model.
 
 # Deep Learning Models
 
-## LSTM Forecasting Model
+## LSTM Forecasting
 
-LSTM networks were implemented for sequential time-series forecasting.
+LSTM networks are used for sequential time-series demand prediction.
 
-### Capabilities:
+### Capabilities
 
-- Long-term dependency learning
-- Sequential demand pattern recognition
-- Time-series forecasting
+- Long-Term Dependency Learning
+- Sequential Pattern Recognition
+- Demand Forecasting
 
 ---
 
 ## Temporal Fusion Transformer (TFT)
 
-Temporal Fusion Transformer was implemented for advanced multi-horizon forecasting.
+TFT is implemented for advanced multi-horizon forecasting.
 
-### Features:
+### Features
 
-- Attention mechanism
-- Multi-horizon forecasting
-- Temporal feature learning
-- State-of-the-art forecasting architecture
+- Attention Mechanism
+- Multi-Horizon Forecasting
+- Temporal Feature Learning
+- State-of-the-Art Time-Series Architecture
 
 ---
 
 # Explainable AI
 
-SHAP analysis was implemented to explain model predictions.
+SHAP analysis is implemented for forecast explainability.
 
-### SHAP Features:
+### SHAP Features
 
-- Feature importance analysis
-- Forecast interpretability
-- Demand influence visualization
+- Feature Importance Analysis
+- Forecast Transparency
+- Demand Influence Visualization
 
 Generated Outputs:
 
-- SHAP summary plots
-- SHAP feature importance graphs
+- SHAP Summary Plots
+- SHAP Feature Graphs
 
 ---
 
 # FastAPI Backend
 
-The project includes production-ready APIs using FastAPI.
+Production-ready forecasting APIs built using FastAPI.
 
 ## API Endpoints
 
@@ -316,98 +324,55 @@ GET /
 
 GET /health
 
-### Model Information
-
-GET /model-info
-
 ### Forecast Endpoint
 
 POST /forecast
 
----
+### Model Information
 
-# Streamlit Dashboard
-
-An enterprise-style interactive dashboard was developed using Streamlit.
-
-Dashboard Features:
-
-- Forecast generation
-- Demand visualization
-- KPI monitoring
-- Inventory analytics
-- Forecast trend charts
-- Interactive forecasting interface
+GET /model-info
 
 ---
 
 # Monitoring and Drift Detection
 
-The system continuously monitors:
+The monitoring system continuously tracks:
 
-- Forecast accuracy
+- Forecast Accuracy
 - WMAPE
 - RMSE
-- Drift thresholds
-- Forecast instability
+- Forecast Drift
+- Prediction Errors
 
-Drift detection mechanisms identify abnormal forecasting behavior automatically.
+Drift detection automatically identifies unstable forecasting behavior.
 
 ---
 
 # Automated Retraining Pipeline
 
-The retraining pipeline automatically:
+The retraining pipeline:
 
-- Detects model degradation
+- Detects performance degradation
 - Retrains forecasting models
 - Saves updated models
-- Maintains forecasting quality
+- Maintains forecasting stability
 
-Saved models are stored using:
+Saved Models:
 
-- Joblib
-- Pickle serialization
+- Joblib Serialization
+- Persistent Model Storage
 
 ---
 
 # Docker Deployment
 
-The project supports containerized deployment using Docker.
+The project supports Docker-based deployment.
 
-Docker Features:
+## Docker Features
 
-- Portable deployment
-- Environment consistency
-- Production-ready setup
-- Cloud deployment support
-
----
-
-# Results
-
-The forecasting system successfully:
-
-- Reduced forecasting error
-- Improved demand prediction accuracy
-- Learned seasonal demand patterns
-- Generated explainable forecasts
-- Automated monitoring and retraining
-
----
-
-# Future Improvements
-
-Future enhancements may include:
-
-- Real-time streaming forecasts
-- Multi-store forecasting
-- Reinforcement Learning optimization
-- Cloud deployment automation
-- Graph Neural Networks for product relationships
-- Live competitor price integration
-- Forecast anomaly detection
-- Multi-agent forecasting systems
+- Portable Deployment
+- Environment Consistency
+- Production Deployment Support
 
 ---
 
@@ -416,5 +381,122 @@ Future enhancements may include:
 ## Clone Repository
 
 ```bash
-git clone https://github.com/your-username/DemandCast_AI.git
+git clone https://github.com/Rouman03/DemandCast_AI.git
 ```
+
+---
+
+## Navigate to Project
+
+```bash
+cd DemandCast_AI
+```
+
+---
+
+## Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+---
+
+## Activate Environment
+
+### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+### Mac/Linux
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# Running the Project
+
+## Run FastAPI Backend
+
+```bash
+uvicorn backend.app:app --reload
+```
+
+Backend:
+http://127.0.0.1:8000
+
+Swagger Docs:
+http://127.0.0.1:8000/docs
+
+---
+
+## Run Streamlit Dashboard
+
+```bash
+streamlit run frontend/dashboard.py
+```
+
+---
+
+# Docker Commands
+
+## Build Docker Image
+
+```bash
+docker build -f docker/Dockerfile -t demandcast-ai .
+```
+
+---
+
+## Run Docker Container
+
+```bash
+docker run -p 8000:8000 demandcast-ai
+```
+
+---
+
+# Results
+
+The forecasting system successfully:
+
+- Improved forecasting accuracy
+- Learned seasonal demand patterns
+- Generated explainable forecasts
+- Automated monitoring workflows
+- Implemented retraining pipelines
+
+---
+
+# Future Improvements
+
+Future enhancements may include:
+
+- Real-Time Forecast Streaming
+- Multi-Store Forecasting
+- Reinforcement Learning Optimization
+- Forecast Anomaly Detection
+- Graph Neural Networks
+- Live Competitor Pricing Integration
+
+---
+
+# Author
+
+Rouman Syed
+
+Artificial Intelligence and Machine Learning Project
+
+Demand Forecasting and Supply Chain Optimization System
