@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+processed/
+saved_models/
+lightning_logs/
+data/raw/
+*.pyc
+.DS_Store
